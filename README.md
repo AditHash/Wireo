@@ -1,12 +1,14 @@
-# SilentWired
+# Wireo
 
-Privacy-first, one-to-one messaging. A personal engineering project exploring secure communication, networking, cryptography and distributed systems.
+Wire a message or a photo to one other person. Privacy-first, one-to-one messaging. A personal engineering project exploring secure communication, networking, cryptography and distributed systems.
 
-**Status: v0 — design and isolated learning experiments. Not suitable for real private communication.**
+**Status: v0 — browser prototype planned, not implemented yet. v0 is not end-to-end encrypted: the server can read messages and photos. Test data only.**
+
+Formerly SilentWired.
 
 ## Goal
 
-Only verified intended endpoints should be able to decrypt messages. The relay handles ciphertext and necessary routing metadata, never plaintext or private messaging keys. No master key or plaintext fallback.
+From v1, only verified intended endpoints should be able to decrypt messages. The relay handles ciphertext and necessary routing metadata, never plaintext or private messaging keys. No master key or plaintext fallback.
 
 ## Start here
 
@@ -14,7 +16,7 @@ Only verified intended endpoints should be able to decrypt messages. The relay h
 - [Roadmap](docs/ROADMAP.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Threat model](docs/THREAT_MODEL.md)
-- [First experiment](experiments/README.md)
+- [Learning experiments](experiments/README.md)
 - [Security policy](SECURITY.md)
 
 ## Development

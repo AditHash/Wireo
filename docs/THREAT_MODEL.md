@@ -1,5 +1,7 @@
 # Threat model — initial draft
 
+This describes the v1 target. The v0 prototype has no end-to-end encryption: the relay can read every message and photo, and anyone with a room link can try to join. Use test data only.
+
 ## Assets and trust boundaries
 
 Message plaintext, private identity/session keys, local history, device credentials and metadata. Trust verified client endpoints and their software supply chain; treat the relay, network and server storage as potentially hostile for message confidentiality.

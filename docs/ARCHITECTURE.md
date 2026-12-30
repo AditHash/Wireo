@@ -1,5 +1,21 @@
 # Architecture — proposed
 
+## v0 browser prototype
+
+```mermaid
+flowchart LR
+  A["Browser A"] <-->|"WebSocket: messages, photos"| R["FastAPI relay: rooms in memory"]
+  R <-->|"WebSocket: messages, photos"| B["Browser B"]
+```
+
+- Client: React and TypeScript. Server: FastAPI with WebSockets.
+- A room holds at most two people and is joined through an unguessable link.
+- The relay forwards messages and photos without writing them to disk, a database or logs. A room and its contents end when both people leave.
+- Photos: JPEG, PNG and WebP, up to about 5 MB each. The server enforces type and size.
+- The relay sees plaintext, so the page shows a "test only, not encrypted" label.
+
+## Target design from v1
+
 ```mermaid
 flowchart LR
   A["Alice client: keys + encryption"] <-->|"Ciphertext over TLS"| R["Relay: auth, routing, queue"]

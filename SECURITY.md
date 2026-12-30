@@ -1,6 +1,6 @@
 # Security policy
 
-SilentWired is experimental and has no supported production release. Do not use it for sensitive communication.
+Wireo is experimental and has no supported production release. Do not use it for sensitive communication. The v0 prototype is not end-to-end encrypted.
 
 Report suspected vulnerabilities privately to the repository maintainer, using GitHub private vulnerability reporting if enabled. Do not post secrets, private keys, personal data or exploitable details in public issues.
 

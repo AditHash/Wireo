@@ -1,8 +1,12 @@
 # Vision
 
-SilentWired begins as a personal learning project focused on confidential one-to-one messaging, inspired by privacy-first messengers. A future public launch is optional.
+Wireo begins as a personal learning project focused on confidential one-to-one messaging, inspired by privacy-first messengers. A future public launch is optional.
+
+The name comes from wiring something to someone: a message or a photo. Money transfer is not a planned feature.
 
 ## Non-negotiable design goals
+
+These apply from v1. The v0 prototype is a temporary, clearly labelled exception for test data.
 
 - End-to-end encryption by default for private messaging, with no downgrade path.
 - Only intended, verified client endpoints hold decryption keys.
@@ -12,4 +16,4 @@ SilentWired begins as a personal learning project focused on confidential one-to
 
 ## Initial non-goals
 
-Groups, channels, calls, social feeds, bots, large-scale distributed infrastructure and commercialization. Start with two clients and a relay, using test data only.
+Groups, channels, calls, social feeds, bots, large-scale distributed infrastructure and commercialization. Start with two browser clients and a relay, using test data only.

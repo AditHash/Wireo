@@ -5,7 +5,7 @@
 - Follow version-based branches (v0, v1, etc.). Do not create future branches prematurely.
 - Keep educational cryptography and plaintext networking experiments isolated from production code; use synthetic data only.
 - Use established cryptographic protocols and reviewed implementations for actual messaging. Never invent a production cipher, key exchange or ratchet.
-- Never send private messaging keys or plaintext messages to the backend. Never log secrets, plaintext or tokens. Fail closed on authentication and integrity errors.
+- Never send private messaging keys or plaintext messages to the backend. The only exception is the v0 browser prototype, which relays plaintext test data, must show a "test only, not encrypted" label and must never store or log content. Never log secrets, plaintext or tokens. Fail closed on authentication and integrity errors.
 - Document design choices, threat model changes, tests and limitations. Do not claim security properties that are not verified.
 - Do not add AI co-author trailers or AI attribution boilerplate to commit messages. Preserve accurate Git authorship and any required legal or license notices.
 - Do not change licenses, visibility, default branch or repository settings without maintainer direction.
